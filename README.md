@@ -549,13 +549,3 @@ This project demonstrates practical engineering across:
 - Software Engineering
 - Production-Oriented AI Architecture
 
-## Author
-
-### Snehal Shivaji Molavade
-
-Data Engineering | AI Engineering | Generative AI | LLM Engineering
-
-Master of Science in Information Systems  
-Northeastern University, Boston
-
-[GitHub Profile](https://github.com/molavades)
