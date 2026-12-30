@@ -1,0 +1,12 @@
+pyproject.toml
+src/opspilot/__init__.py
+src/opspilot/config.py
+src/opspilot/consumer.py
+src/opspilot/etl.py
+src/opspilot/events.py
+src/opspilot/producer.py
+src/opspilot_ai.egg-info/PKG-INFO
+src/opspilot_ai.egg-info/SOURCES.txt
+src/opspilot_ai.egg-info/dependency_links.txt
+src/opspilot_ai.egg-info/requires.txt
+src/opspilot_ai.egg-info/top_level.txt

@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: opspilot-ai
+Version: 0.1.0
+Summary: Real-time AI incident investigation platform
+Requires-Python: >=3.11
+Requires-Dist: psycopg[binary]<4,>=3.2
+Requires-Dist: confluent-kafka<3,>=2.8
+Requires-Dist: pydantic<3,>=2.10
+Requires-Dist: python-dotenv<2,>=1

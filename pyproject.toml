@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opspilot-ai"
+version = "0.1.0"
+description = "Real-time AI incident investigation platform"
+requires-python = ">=3.11"
+
+dependencies = [
+    "psycopg[binary]>=3.2,<4",
+    "confluent-kafka>=2.8,<3",
+    "pydantic>=2.10,<3",
+    "python-dotenv>=1,<2"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
