@@ -1,0 +1,23 @@
+[
+  {
+    "document_id": "RB-001",
+    "title": "Customer Schema Mismatch",
+    "filename": "schema_mismatch.md",
+    "pipeline_id": "customer_ingestion",
+    "error_code": "SCHEMA_MISMATCH"
+  },
+  {
+    "document_id": "RB-002",
+    "title": "Invalid Customer Identifier",
+    "filename": "invalid_customer_id.md",
+    "pipeline_id": "customer_ingestion",
+    "error_code": "INVALID_CUSTOMER_ID"
+  },
+  {
+    "document_id": "RB-003",
+    "title": "Mandatory Field Data Quality Failure",
+    "filename": "data_quality_error.md",
+    "pipeline_id": "customer_ingestion",
+    "error_code": "DATA_QUALITY_ERROR"
+  }
+]
