@@ -1,0 +1,47 @@
+[
+  {
+    "id": "Q001",
+    "query": "The incoming file has a different schema than expected",
+    "relevant_document_ids": ["RB-001"]
+  },
+  {
+    "id": "Q002",
+    "query": "A required source column disappeared after an upstream change",
+    "relevant_document_ids": ["RB-001"]
+  },
+  {
+    "id": "Q003",
+    "query": "Unexpected file headers are preventing ingestion",
+    "relevant_document_ids": ["RB-001"]
+  },
+  {
+    "id": "Q004",
+    "query": "A customer identifier contains alphabetic characters instead of an integer",
+    "relevant_document_ids": ["RB-002"]
+  },
+  {
+    "id": "Q005",
+    "query": "The ETL pipeline cannot convert the customer ID to a numeric type",
+    "relevant_document_ids": ["RB-002"]
+  },
+  {
+    "id": "Q006",
+    "query": "Incoming customer identifiers have an invalid data format",
+    "relevant_document_ids": ["RB-002"]
+  },
+  {
+    "id": "Q007",
+    "query": "Customer records are missing mandatory email and name values",
+    "relevant_document_ids": ["RB-003"]
+  },
+  {
+    "id": "Q008",
+    "query": "Validation failed because a customer ID was zero",
+    "relevant_document_ids": ["RB-003"]
+  },
+  {
+    "id": "Q009",
+    "query": "Required customer fields are blank",
+    "relevant_document_ids": ["RB-003"]
+  }
+]
